@@ -1,13 +1,13 @@
 {
-  "originHash" : "0c45863af977130c0515db3d586a895a8517666606991a86b743c888b929a285",
+  "originHash" : "c8ac35a4d64a8f45c396d89abd47e8bba3d28bee339ba890c45b5cfd6d3d35c8",
   "pins" : [
     {
       "identity" : "floconswift",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/openflocon/FloconSwift.git",
       "state" : {
-        "revision" : "589fca4c88efc9b792fce71695960bcdeddad025",
-        "version" : "2.1.1"
+        "revision" : "e9bbacc65100e1ee272520045b47a9ed1c508dc1",
+        "version" : "2.1.2"
       }
     },
     {
